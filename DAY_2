@@ -58,3 +58,109 @@ class Main{
            System.out.println("Not Equal");
     }
 }
+
+7.GREATEST OF TWO NUMBERS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        if (a>b){
+            System.out.println(a+" is greater.");
+        }
+        else
+           System.out.println(b+" is greater.");
+    }
+}
+
+8. POSITIVE OR NEGATIVE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if (a>0){
+            System.out.println("Positive");
+        }
+        else if(a == 0){
+            System.out.println("Zero");
+        }
+        else
+           System.out.println("Negative");
+    }
+}
+
+9. CHECK GIVEN NUMBER IS DIVISIBLE BY 3 OR NOT(IF NOT PRINT THE REMAINDER)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if (a%3 == 0){
+            System.out.println("DIVISIBLE BY 3");
+        }
+        else
+           System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+a%3);
+    }
+}
+
+10.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if (a%3 == 0 && a%5 == 0){
+            System.out.println("HiHello");
+        }
+        else if (a%3 == 0 ){
+           System.out.println("Hi");
+        }  
+        else if (a%5==0 ){
+            System.out.println("Hello");
+        }
+
+    }
+}
+
+11.CHECK THE GIVEN YEAR IS LEAP YEAR OR NOR LEAP YEAR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if ((a%400 == 0) || (a%4 == 0 && a%100 !=0 )){
+            System.out.println("leap");
+        }
+        else 
+        System.out.println("not leap");
+
+    }
+}
+
+12.    ELECTRICITY BILL CALCULATOR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if (a<=100){
+            int b = a*100;
+            System.out.println(b);
+        }
+        else if(a<=200){
+            int b = (a-100)*15 + 1000;
+            System.out.println(b);
+        }
+        else if(a<=300){
+            int b = (a-200)*20 + 2500;
+            System.out.println(b);
+        }
+        else{
+           int b = (a-300)*25 + 4500;
+           System.out.println(b);
+        }
+        
+    }
+}
