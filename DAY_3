@@ -79,16 +79,59 @@ class Main{
     }
 }
 
-5.DISPLAY THE FACTOR VALUE OF THE GIVEN NUMBER
+5.DISPLAY THE FACTOR VALUE OF THE GIVEN NUMBER                       
 import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         int i;
-        for(i=1;i<=a;i++){
+        for(i=1;i<=a;i++){               //for(i=1;i<=a/2;i++)
             if(a%i==0){
             System.out.println(i);}
         }
+                                        // System.out.println(n);
+    }
+}
+
+6.FACTORIAL OF GIVEN NUMBER
+ import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b=1;
+        for(int i=1;i<=a;i++){
+            b=b*i;
+        }
+         System.out.println(b);
+    }
+}
+7.MULTIPLICATION TABLE
+  import java.util.*;
+  class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        for(int i=1;i<=a;i++){
+            System.out.println(a+"*"+i+"="+i*b);
+        }
+         
+    }
+}
+7.MULTIPLICATION TABLE WITHOUT USING * OPERATOR
+  import java.util.*;
+  class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = 0;
+        for(int i=1;i<=a;i++){
+            c += b;
+            System.out.println(a+" * "+i+" = "+c);
+        }
+         
     }
 }
