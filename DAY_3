@@ -64,3 +64,31 @@ class Main{
         }
     }
 }
+
+4.DISPLAY THE RESULT BASED ON THE GIVEN RANGE USING FOR LOOP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int i;
+        for(i=a;i<b;i++){
+            System.out.println(i);
+        }
+    }
+}
+
+5.DISPLAY THE FACTOR VALUE OF THE GIVEN NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int i;
+        for(i=1;i<=a;i++){
+            if(a%i==0){
+            System.out.println(i);}
+        }
+    }
+}
