@@ -120,7 +120,7 @@ class Main{
          
     }
 }
-7.MULTIPLICATION TABLE WITHOUT USING * OPERATOR
+8.MULTIPLICATION TABLE WITHOUT USING * OPERATOR
   import java.util.*;
   class Main{
     public static void main(String[] args){
@@ -136,7 +136,7 @@ class Main{
     }
 }
 
-8.COUNT NUMBER OF DIGITS (USING WHILE LOOP)
+9.COUNT NUMBER OF DIGITS (USING WHILE LOOP)
 import java.util.*;
   class Main{
     public static void main(String[] args){
@@ -151,7 +151,7 @@ import java.util.*;
         }
          
     }
-9.SUM OF DIGITS
+10.SUM OF DIGITS
   import java.util.*;
   class Main{
     public static void main(String[] args){
@@ -163,6 +163,44 @@ import java.util.*;
             a=a/10;
         }
         System.out.println(b);
+        }
+         
+    }
+
+11.DIGIT REVERSING
+   import java.util.*;
+   class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = 0;
+        int result = 0;
+        while(a!=0){
+            b=a%10;
+            result=result*10+b;
+            a=a/10;
+        }
+        System.out.println(result);
+        }
+         
+    }
+ 12.OCCURANCE OF A DIGIT
+    import java.util.*;
+    class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = 0;
+        int result = 0;
+        while(a!=0){
+            c=a%10;
+            if(c==b){
+                result++;
+            }
+            a=a/10;
+        }
+        System.out.println(result);
         }
          
     }
