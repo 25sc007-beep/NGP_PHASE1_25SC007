@@ -200,7 +200,7 @@ OUTPUT:
     *****
      *****
       *****
-40.PATTERN(BASE3,BASE2,BASE3)
+10.PATTERN(BASE3,BASE2,BASE3)
     import java.util.*;
     class Main{
     public static void main (String[] args) {
@@ -226,7 +226,7 @@ OUTPUT:
   **   **
   *    *
 
-10.REVERSE OF 10
+11.REVERSE OF 10
     import java.util.*;
     class Main{
     public static void main (String[] args) {
@@ -252,7 +252,7 @@ OUTPUT
   **** ****
   **********
 
-11.DRAW THE PATTERN
+12.DRAW THE PATTERN
    import java.util.*;
    class Main{
    public static void main (String[] args) {
@@ -269,7 +269,7 @@ OUTPUT
     }
 }
 OUTPUT:
-      5
+    5
     *
     **
     ***
