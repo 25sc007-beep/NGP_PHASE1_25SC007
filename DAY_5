@@ -32,7 +32,7 @@ OUTPUT:
         int row,col;
         for(row=0;row<n;row++,System.out.println()){
             for(col=0;col<n;col++){
-                if(row==col ||row+col ==4 )
+                if(row==col ||row+col ==n-1 )
                  System.out.print("+");
                  else
                  System.out.print(" ");
@@ -49,27 +49,329 @@ OUTPUT:
 +   +
 
 3.
- import java.util.*;
- class Main{
+import java.util.*;
+class Main{
     public static void main (String[] args) {
         Scanner sc =new Scanner (System.in);
         int n =sc.nextInt();
         int row,col;
         for(row=0;row<n;row++,System.out.println()){
             for(col=0;col<n;col++){
-                if(row==col  )
+                if((row+col)%2==0)
                  System.out.print("0 ");
-                 else if(row+col==n-1 || row+col==1 || row+col==5)
-                 System.out.print("1 ");
                  else
-                 System.out.print("0 ");
+                 System.out.print("1 ");
             }
         }
     }
 }
 OUTPUT:
+4
+0 1 0 1 
+1 0 1 0 
+0 1 0 1 
+1 0 1 0 
+
+4.SQUARE AND X PATTERN
+ import java.util.*;
+ class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int n =sc.nextInt();
+        int b =2*n-1;
+        int row,col;
+        for(row=0;row<b;row++,System.out.println()){
+            for(col=0;col<b;col++){
+                 if(row==col ||row+col ==b-1 )
+                 System.out.print("+ ");
+                 else if(row==0 || row==b-1 || col==0 || col==b-1)
+                 System.out.print("+ ");
+                 else
+                 System.out.print("  ");
+            }
+        }
+    }
+}
+OUTPUT:
+  4
++++++++
+++   ++
++ + + +
++  +  +
++ + + +
+++   ++
++++++++
+
+Data Structures 
+• When memory is allocated continuously, the memory blocks are 
+organized in a systematic manner. 
+• Data from the program is stored in the main memory (RAM). To store 
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data 
+Structure. 
+Definition: 
+A Data Structure is a way of organizing, storing, and managing data in memory 
+so that it can be accessed and modified efficiently. 
+Array 
+The most basic and widely used data structure is the Array. 
+What is an Array? 
+An array is a collection of elements of the same data type stored in 
+contiguous memory locations.
+Scalar Variable 
+A scalar variable can store only one value. 
+int n; 
+float f; 
+double x; 
+char ch; 
+Variable Stores 
+n 
+f 
+x 
+One integer 
+One float 
+One double 
+Variable Stores 
+ch 
+Array 
+int a[]=new int[5]; 
+One character 
+Stores 5 integer values using a single variable name.
+Advantages of Array 
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables.  
+Syntax: 
+datatype arrayname[]=new datatype[];
+
+5.PRINT THE ARRAY ELEMENT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[] = new int[n];
+        int sum=0;
+        for(int i=0;i<n;i++){
+            arr[i] = sc.nextInt();
+        }
+        for(int i=0;i<n;i++){
+           System.out.print(arr[i]+" ");
+        }
+            }
+        }
+OUTPUT:
+      5
+      10 20 30 40 50
+10 20 30 40 50 
+
+6.SUM OF ARRAY
+  import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[] = new int[n];
+        int sum=0;
+        for(int i=0;i<n;i++){
+            arr[i] = sc.nextInt();
+            
+        }
+        for (int i=0;i<n;i++){
+            sum = sum+arr[i];
+        }
+        System.out.println("Sum of Array Elements : "+sum);
+    }
+}
+    
+OUTPUT:
+   5
+   10 20 30 40 50
+Sum of Array Elements : 150
+
+7.COUNT EVEN AND ODD NUMBER IN ARRAY
+  import java.util.*;
+  class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[] = new int[n];
+        int oc =0,ec=0;
+        for(int i=0;i<n;i++){
+            arr[i] = sc.nextInt();
+            if (arr[i]%2==0){
+                ec++;
+            }
+            else
+               oc++;
+            
+        }
+        System.out.println("Number of Even Numbers: "+ec);
+        System.out.println("Number of Odd Numbers: "+oc);
+       
+    }
+}
+OUTPUT:
+   10
+   2 3 4 5 6 77 89 76 1 10     
+Number of Even Numbers: 5
+Number of Odd Numbers: 5
+
+8.SWAPPING OF TWO NUMBERS USING TEMP VARIABLE
+    import java.util.*;
+    class Main{
+     public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int a =sc.nextInt();
+        int b =sc.nextInt();
+        int temp = a;
+        a = b;
+        b = temp;
+       System.out.print(a+" ");
+       System.out.print(b+" ");
+    }
+}
+OUTPUT:
+  20 30
+  30 20
+
+9.SWAPPING OF TWO NUMBER (WITHOUT USING TEMPERARY VARIABLE)
+   import java.util.*;
+   class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int a =sc.nextInt();
+        int b =sc.nextInt();
+        a =a+b;
+        b=a-b;
+        a=a-b;
+       System.out.print(a+" ");
+       System.out.print(b+" ");
+    }
+}
+OUTPUT:
+  20 30
+ 30 20 
+
+10.SWAPPING OF TWO NUMBERS USING XOR (WITHOUT USING TEMPERARY VARIABLE AND ARITHMETIC OPERATION) 
+  import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int a =sc.nextInt();
+        int b =sc.nextInt();
+        a = a^b;
+        b=a^b;
+        a=a^b;
+       System.out.print(a+" ");
+       System.out.print(b+" ");
+    }
+}
+ OUTPUT:
+   32 43
+   43 32 
+
+11.REVERSE THE ARRAY 
+ import java.util.*;
+ class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int a =sc.nextInt();
+        int arr[] = new int[a];
+        for(int i=0;i<a;i++){
+            arr[i] = sc.nextInt();
+        }
+       for(int i=a-1;i>=0;i--){
+           System.out.print(arr[i]+" ");
+       }
+    }
+}
+ OUTPUT:
 5
-0 1 0 1 
-1 0 1 0 
-0 1 0 1 
-1 0 1 0 
+20 30 40 50 60
+60 50 40 30 20 
+
+12.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int a =sc.nextInt();
+        int arr[] = new int[a];
+        int sum=0,c=0;
+        for(int i=0;i<a;i++){
+            arr[i] = sc.nextInt();
+            if(arr[i]%3==0 && arr[i]%2==0){
+                sum=sum+arr[i];
+                c++;
+            }
+        }
+        float ans = (float) sum/c;
+        System.out.printf("%.2f",ans);
+    }
+}
+OUTPUT:
+ 5 
+2 18 6 5 24
+16.00
+
+13.REVERSE THE STRING USING SWAP
+  import java.util.*;
+  class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++){
+            arr[i] = sc.nextInt();
+            int s=0;
+            int e=n-1;
+            while(s<e){
+                int temp = arr[s];
+                arr[s] = arr[e];
+                arr[e] = temp;
+                s++;
+                e--;
+            }
+        }
+            for(int i=0;i<n;i++)
+            System.out.print(arr[i]+" ");
+        
+    }
+}
+OUTPUT:
+  5
+  10 20 30 40 50
+50 20 30 40 10 
+
+14.CHECK THE ELEMENT
+  import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++){
+            arr[i] = sc.nextInt();
+            
+        }
+        int s=sc.nextInt();
+        int f =0;
+        for(int i=0;i<n;i++){
+        if (arr[i]==s){
+            f++;
+            break;
+        }   
+        }
+        if(f==1)
+            System.out.print("found ");
+        else
+          System.out.print("Not found");
+        
+    }
+}
+OUTPUT:
+  5
+  10 34 43 57 20
+  57
+found 
