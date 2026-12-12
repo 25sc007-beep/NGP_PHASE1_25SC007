@@ -1,0 +1,77 @@
+1.MISSING VALUE IN NATURAL NUMBERS
+  import java.util.*;
+  class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int sum=0;
+        for(int i =0;i<n-1;i++){
+            arr[i] = sc.nextInt();
+            sum =sum+arr[i];
+        }
+        int m = (n*(n+1))/2;
+        int b =m-sum;
+        System.out.println("Missing value: "+b);
+        }
+    }
+OUTPUT:
+    5
+ 1 2 4 5
+ Missing value: 3
+2.2-D ARRAY:
+  import java.util.*;
+  class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int r =sc.nextInt();
+        int c =sc.nextInt();
+        int arr[][] = new int[r][c];
+        int i,j;
+        for(i=0;i<r;i++){
+            for(j=0;j<c;j++){
+                arr[i][j] = sc.nextInt();
+            }
+            
+        }
+            for(i=0;i<r;i++,System.out.println()){
+                for(j=0;j<c;j++)
+                System.out.print(arr[i][j]+" ");
+            }
+        
+  }  }
+OUTPUT:
+  2 2 
+  2 3 4 5 
+2 3 
+4 5 
+
+3.2D-ARRAY PRINT PRIMARY AND SECONDARY DIAGONAL
+  import java.util.*;
+  class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n =sc.nextInt();
+        int arr[][] = new int[n][n];
+        int i,j;
+        for(i=0;i<n;i++){
+            for(j=0;j<n;j++){
+                arr[i][j] = sc.nextInt();
+            }
+            
+        }
+            for(i=0;i<n;i++){
+                System.out.print(arr[i][i]+" ");}
+                System.out.println();
+                
+            for (i=0;i<n;i++){
+                System.out.print(arr[i][n-1-i]+" ");
+            }
+        
+  }  }
+OUTPUT:
+  2
+  2 3 4 5 
+2 5 
+3 4 
+
