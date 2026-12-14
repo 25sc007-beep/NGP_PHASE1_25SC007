@@ -73,7 +73,7 @@ class Main{
 OUTPUT:
     WElcome  
 Vowels count :3
-6.
+6.CONVERT LOWERCASE TO UPPERCASE USING ASCII VALUE
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -112,3 +112,21 @@ class Main{
 OUTPUT:
   welcome
 WELCOME
+8.REVERSING A STRING
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        String rev="";
+        for (char ch:s.toCharArray()){
+             rev=ch+rev;
+            
+              
+            
+        }System.out.print(rev);
+    }
+}
+OUTPUT:
+ hello
+olleh
