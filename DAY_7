@@ -54,3 +54,61 @@ class Main{
         System.out.print(c+1);
     }
 }
+OUTPUT:
+
+5.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine().toUpperCase();
+        int c=0;
+        for (char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            c++;
+            
+        }System.out.println("Vowels count :"+c);
+    }
+}
+OUTPUT:
+    WElcome  
+Vowels count :3
+6.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        for (char ch:s.toCharArray()){
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+    }
+}
+OUTPUT:
+    welcome
+WELCOME
+
+7.CONVERT STRING INTO LOWERCASE TO UPPERCASE AND VICE VERSA
+  import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        for (char ch:s.toCharArray()){
+            
+            if (ch>='A'&& ch<='Z'){
+            ch=(char)(ch+32);
+            System.out.print(ch);}
+            else if (ch>='a'&& ch<='z'){
+            ch=(char)(ch-32);
+            System.out.print(ch);}
+            else
+              System.out.print(ch);
+            
+        }
+    }
+}
+OUTPUT:
+  welcome
+WELCOME
