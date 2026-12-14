@@ -1,4 +1,4 @@
-
+1.
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -43,6 +43,26 @@ class Main{
 No of Character in String:3
 
 4.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+			if(ch==' ') {
+				count++;
+			}
+		}
+		System.out.print(count+1);
+	}
+}
+
+OUTPUT:
+a b c d e f g
+7
+
+5.
  import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -56,7 +76,27 @@ class Main{
 }
 OUTPUT:
 
-5.
+6.FIND THE NUMBER OF VOWELS IN STRING
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+			if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u') {
+				count++;
+			}
+		}
+		System.out.print(count);
+	}
+}
+
+OUTPUT:
+dharshan
+2
+
+7.COUNT THE NUMER OF VOWELS USING UPPERCASE
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -73,7 +113,8 @@ class Main{
 OUTPUT:
     WElcome  
 Vowels count :3
-6.CONVERT LOWERCASE TO UPPERCASE USING ASCII VALUE
+
+8.CONVERT LOWERCASE TO UPPERCASE USING ASCII VALUE
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -89,7 +130,7 @@ OUTPUT:
     welcome
 WELCOME
 
-7.CONVERT STRING INTO LOWERCASE TO UPPERCASE AND VICE VERSA
+9.CONVERT STRING INTO LOWERCASE TO UPPERCASE AND VICE VERSA
   import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -112,7 +153,7 @@ class Main{
 OUTPUT:
   welcome
 WELCOME
-8.REVERSING A STRING
+10.REVERSING A STRING
  import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -130,3 +171,79 @@ class Main{
 OUTPUT:
  hello
 olleh
+11.PRINT WITHOUT DUPLICATE VALUE AND IN ORDER
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for (char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+              if(arr[i]==1)
+              System.out.print((char)(i));
+            
+        }
+}}
+OUTPUT:
+     
+12.PRINT THE DUPLICATE VALUE 
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for (char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+              if(arr[i]>1)
+              System.out.print((char)(i));
+            
+        }
+}}
+OUTPUT:
+ hello
+l
+13.FREQUENCY OF CHARACTERS
+  import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        int arr[] = new int[256];
+        
+        for (char ch:s1.trim().toCharArray()){
+            arr[ch] ++;
+        }
+        for (int i=0; i<256; i++){
+            if (arr[i] >=1) System.out.print((char)(i) + ": "+ arr[i] + " ");
+        }
+    }
+}
+OUTPUT:
+ ASAASADFASFSD
+A: 5 D: 2 F: 2 S: 4 
+
+14.PALINDROME OR NOT
+   import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s= sc.nextLine().toLowerCase();
+        String rev ="";
+        
+        
+        for (char ch:s.toCharArray()){
+            rev = ch+rev;
+        }
+        if (rev.equals(s)) System.out.print("Palindrome");
+        else System.out.print("Not a Palindrome");
+    }
+}
+OUTPUT:
+ Heh
+Palindrome
