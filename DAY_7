@@ -247,3 +247,36 @@ class Main{
 OUTPUT:
  Heh
 Palindrome
+15.
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int st =sc.nextInt();
+        int a = sc.nextInt();
+        StringBuilder obj1 = new StringBuilder(s);
+        obj1.delete(st,a);
+        System.out.print(obj1);
+    }
+}
+OUTPUT:
+   welcome
+0 3
+come
+16.
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int a = sc.nextInt();
+        StringBuilder obj1 = new StringBuilder(s);
+        obj1.deleteCharAt(a);
+        System.out.print(obj1);
+    }
+}
+output:
+ welcome
+3
+welome
