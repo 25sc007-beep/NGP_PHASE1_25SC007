@@ -81,3 +81,22 @@ OUTPUT:
    5
    5
 Simple Intrest: 25000
+
+5.SQUARE AND CUBE 
+ import java.util.*;
+public class Main
+{
+    int num;
+    Main(int n){
+        this.num = n;
+		System.out.println((int)Math.pow(n,2)+" "+(int)Math.pow(n,3));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int n = sc.nextInt();
+	    Main obj = new Main(n);
+	}
+}
+OUTPUT:
+5
+25 125
