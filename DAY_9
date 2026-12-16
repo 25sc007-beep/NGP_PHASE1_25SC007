@@ -57,3 +57,27 @@ OUTPUT:
   3 4
 Area of the rectangle: 12
 
+4.SIMPLE INTREST:
+   import java.util.*;
+public class Main
+{
+    int principle,time,rate;
+    Main(int p,int r,int t){
+        this.principle = p;
+        this.rate = r;
+        this.rate = t;
+		System.out.println("Simple Intrest: "+(p*r*t)/100);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int p = sc.nextInt();
+	    int r = sc.nextInt();
+	    int t = sc.nextInt();
+	    Main obj = new Main(p,r,t);
+	}
+}
+OUTPUT:
+   100000
+   5
+   5
+Simple Intrest: 25000
