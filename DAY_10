@@ -1,1 +1,98 @@
+1.SINGLE INHERITANCE
+class grandfather {
+	void gen1() {
+		System.out.println("Gold");
+	}
+}
+class father extends grandfather {
+	void gen2() {
+		System.out.println("Silver");
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		father obj=new father();
+		obj.gen2();
+		obj.gen1();
+	}
+}
 
+OUTPUT:
+Silver
+Gold
+
+2.MULTILEVEL
+class grandfather {
+	void gen1() {
+		System.out.println("Gold");
+	}
+}
+class father extends grandfather {
+	void gen2() {
+		System.out.println("Silver");
+	}
+}
+class son extends father {
+	void gen3() {
+		System.out.println("Platinum");
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		son obj=new son();
+		obj.gen1();
+		obj.gen2();
+		obj.gen3();
+	}
+}
+
+OUTPUT:
+Gold
+Silver
+Platinum
+
+3.
+class grandfather {
+	void gen1() {
+		System.out.println("Gold");
+	}
+}
+class father extends grandfather {
+	void gen2() {
+		System.out.println("Silver");
+	}
+}
+class son extends father {
+	void gen3() {
+		System.out.println("Platinum");
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		System.out.println("Properties of son");
+		son obj=new son();
+		obj.gen1();
+		obj.gen2();
+		obj.gen3();
+		System.out.println("Properties of father");
+		father obj1=new father();
+		obj1.gen1();
+		obj1.gen2();
+		System.out.println("Properties of Grandfather");
+		grandfather obj3=new grandfather();
+		obj3.gen1();
+	}
+}
+
+OUTPUT:
+Properties of son
+Gold
+Silver
+Platinum
+Properties of father
+Gold
+Silver
+Properties of Grandfather
+Gold
+
+4.HIERACHEL
