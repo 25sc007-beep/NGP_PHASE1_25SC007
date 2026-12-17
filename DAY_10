@@ -69,18 +69,16 @@ class son extends father {
 }
 class Main {
 	public static void main (String[] args) {
-		System.out.println("Properties of son");
 		son obj=new son();
+		System.out.println("Properties of son");
 		obj.gen1();
 		obj.gen2();
 		obj.gen3();
 		System.out.println("Properties of father");
-		father obj1=new father();
-		obj1.gen1();
-		obj1.gen2();
+		obj.gen1();
+		obj.gen2();
 		System.out.println("Properties of Grandfather");
-		grandfather obj3=new grandfather();
-		obj3.gen1();
+		obj.gen1();
 	}
 }
 
@@ -95,4 +93,57 @@ Silver
 Properties of Grandfather
 Gold
 
-4.HIERACHEL
+4.HIERACHEL INERITANCE:
+  class grandfather{
+    void gen1(){
+        System.out.println("Gold");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("Palatinum");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("Silver");
+    }
+}
+class daughter extends father{
+    void gen4(){
+        System.out.println("Titanium");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        son s = new son();
+        daughter d = new daughter();
+        System.out.println("Propertise of Grandfather:");
+        s.gen3();
+        System.out.println("Propertise of father:");
+        s.gen1();
+        s.gen2();
+        System.out.println("Propertise of son:");
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("Propertise of daughter:");
+        d.gen1();
+        d.gen2();
+        d.gen4();
+    }
+}
+OUTPUT:
+    Propertise of Grandfather:
+    Silver
+    Propertise of father:
+	Gold
+	Palatinum
+	Propertise of son:
+	Gold
+	Palatinum
+	Silver
+	Propertise of daughter:
+	Gold
+	Palatinum
+	Titanium
