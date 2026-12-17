@@ -147,3 +147,44 @@ OUTPUT:
 	Gold
 	Palatinum
 	Titanium
+
+5.ERROR WHILE USING FINAL KEYWORD:
+final class grandfather{
+    void gen1(){
+        System.out.println("Gold");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("Palatinum");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("Silver");
+    }
+}
+class daughter extends father{
+    void gen4(){
+        System.out.println("Titanium");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        son s = new son();
+        daughter d = new daughter();
+        System.out.println("Propertise of Grandfather:");
+        s.gen3();
+        System.out.println("Propertise of father:");
+        s.gen1();
+        s.gen2();
+        System.out.println("Propertise of son:");
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("Propertise of daughter:");
+        d.gen1();
+        d.gen2();
+        d.gen4();
+    }
+}
