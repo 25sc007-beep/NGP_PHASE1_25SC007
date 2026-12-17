@@ -3,7 +3,7 @@ class grandfather {
 	void gen1() {
 		System.out.println("Gold");
 	}
-}
+} 
 class father extends grandfather {
 	void gen2() {
 		System.out.println("Silver");
