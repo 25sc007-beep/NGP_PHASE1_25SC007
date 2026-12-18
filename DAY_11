@@ -1,1 +1,293 @@
+1.DIFFERENT NUMBERS OF PARAMETERS:
+    import java.util.*;
+    class Main{
+    void add(int a ,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+     Main m =new Main();
+     m.add(a,b);
+     m.add(a,b,c);
+    }
+}
+OUTPUT:
+     3 4 5 
+7
+12
 
+2.METHOD OVERLOADING(DIFFERENT TYPE OF PARAMETERS):
+  import java.util.*;
+class Main{
+    void display(int a ,float b){
+        System.out.println(a+" "+b);
+    }
+    void display(double c,char d){
+        System.out.println(c+" "+d);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        float b=sc.nextFloat();
+        double c=sc.nextDouble();
+        char d=sc.next().charAt(0);
+     Main m =new Main();
+     m.display(a,b);
+     m.display(c,d);
+    }
+}
+OUTPUT:
+  1 2 3 s
+1 2.0
+3.0 s
+
+3.METHOD OVERLOADING (ORDER OF PARAMETERS):
+ import java.util.*;
+class Main{
+    void display(int a ,char b){
+        System.out.println(a+" "+b);
+    }
+    void display(char a,int b){
+        System.out.println(a+" "+b);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        char b=sc.next().charAt(0);
+     Main m =new Main();
+     m.display(a,b);
+     m.display(b,a);
+    }
+}
+OUTPUT:
+ 2 S
+2 S
+S 2
+
+
+4.You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+PROGRAM:
+import java.util.*;
+class student{
+    String name;
+    int rnum;
+    int marks;
+    student(String a ,int b){
+        this.name =a;
+        this.rnum =b;
+    }
+    void calculateTotal(int m1,int m2){
+        marks = m1+m2;
+         System.out.println("------student Details------");
+         System.out.println("Student Name:"+name);
+         System.out.println("Register Number:"+rnum);
+         System.out.println("total marks:"+marks);
+    }
+     void calculateTotal(int m1,int m2,int m3){
+        marks = m1+m2+m3;
+        System.out.println("------student Details------");
+        System.out.println("Student Name:"+name);
+        System.out.println("Register Number:"+rnum);
+        System.out.println("total marks:"+marks);
+    }
+    void calculateTotal(int m1,int m2,int m3,int m4){
+        marks = m1+m2+m3+m4;
+        System.out.println("------student Details------");
+        System.out.println("Student Name:"+name);
+        System.out.println("Register Number:"+rnum);
+        System.out.println("total marks:"+marks);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the Student Name:");
+        String a = sc.nextLine();
+        System.out.print("Enter the Register Number:");
+        int b = sc.nextInt();
+        System.out.print("Enter the Number of Subjects:");
+        int n =sc.nextInt();
+        student obj =new student(a,b);
+        int m1,m2,m3,m4;
+        switch(n){
+            case 2:
+                  System.out.print("Enter the Mark1:");
+                  m1 = sc.nextInt();
+                  System.out.print("Enter the Mark2:");
+                  m2 = sc.nextInt();
+                  obj.calculateTotal(m1,m2);break;
+            case 3:
+                  System.out.print("Enter the Mark1:");
+                  m1 = sc.nextInt();
+                  System.out.print("Enter the Mark2:");
+                  m2 = sc.nextInt();
+                  System.out.print("Enter the Mark3:");
+                  m3 = sc.nextInt();
+                  obj.calculateTotal(m1,m2,m3);break;
+            case 4:
+                  System.out.print("Enter the Mark1:");
+                  m1 = sc.nextInt();
+                  System.out.print("Enter the Mark2:");
+                  m2 = sc.nextInt();
+                  System.out.print("Enter the Mark3:");
+                  m3 = sc.nextInt();
+                  System.out.print("Enter the Mark3:");
+                  m4 = sc.nextInt();
+                  obj.calculateTotal(m1,m2,m3,m4);break;
+        }
+    }
+    
+}
+OUTPUT:
+Enter the Student Name:dharshan
+Enter the Register Number:7
+Enter the Number of Subjects:2
+Enter the Mark1:34
+Enter the Mark2:43
+------student Details------
+Student Name:dharshan
+Register Number:7
+total marks:77
+
+5.METHOD OVERRIDING:
+   class Payment{
+    void pay(){
+        System.out.println("payment should be processed by bank");
+    }
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class creditcard extends Payment{
+    void pay(){
+        System.out.println("number and expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment obj1 = new Gpay();
+        Payment obj2 = new creditcard();
+        
+        obj1.pay();
+        obj2.pay();
+    }
+}
+OUTPUT:
+  pin is required
+number and expiry date is required
+
+6.A software development company is developing a Shape Area Calculation System for an educational application. 
+The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement
+the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+PROGRAM:
+ import java.util.*;
+class Shape{
+    void calculatearea(){
+        System.out.println("Area: ");
+    }
+}
+class Circle extends Shape{
+    int r;
+    Circle(int r){
+        this.r = r;
+    }
+    void calculatearea(){
+        System.out.println("Area of circle: " + (3.1415*(double)(r*r)));
+    }
+}
+class Rectangle extends Shape{
+    int l;
+    int b;
+    Rectangle(int l, int b){
+        this.l = l;
+        this.b =b;
+    }
+    void calculatearea(){
+        System.out.println("Area of rectangle: " + (l*b));
+    }
+}
+class Triangle extends Shape{
+    int b;
+    int h;
+    Triangle(int b, int h){
+        this.b = b;
+        this.h =h;
+    }
+    void calculatearea(){
+        System.out.println("Area of triangle: " + (0.5*b*h));
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter radius: ");
+        int r = sc.nextInt();
+        System.out.print("Enter length: ");
+        int l = sc.nextInt();
+        System.out.print("Enter breadth: ");
+        int b = sc.nextInt();
+        System.out.print("Enter base: ");
+        int ba = sc.nextInt();
+        System.out.print("Enter height: ");
+        int h = sc.nextInt();
+        System.out.println("----------AREA---------");        
+        Shape c = new Circle(r);
+        Shape re = new Rectangle(l,b);
+        Shape t = new Triangle(ba,h);
+        
+        c.calculatearea();
+        re.calculatearea();
+        t.calculatearea();
+    }
+}
+OUTPUT:
+  Enter radius:4
+  Enter length:5
+  Enter breadth:6
+  Enter base:6
+  Enter height:7
+----------AREA----------
+Area of circle: 50.24
+Area of rectangle: 30
+Area of triangle: 21.0
