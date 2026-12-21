@@ -1,5 +1,4 @@
 ARRAYLIST
-
 1. CREATING ARRAYLIST 
 import java.util.*;
 class Main{
