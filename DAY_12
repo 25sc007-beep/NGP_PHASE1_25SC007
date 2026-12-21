@@ -203,3 +203,67 @@ OUTPUT:
 [10, 20, 30, 40, 50]
 []
 true
+10.DISPLAY FIRST AND LOST INDEX:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        System.out.println(obj.indexOf(20));
+        System.out.println(obj.lastIndexOf(20));
+
+    }
+}
+
+11.LINKEDLIST ARRAY:
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        LinkedList<Number> obj = new LinkedList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println("List:"+obj);
+        obj.addFirst(1);
+        System.out.println("Add element at first:"+obj);
+        obj.addLast(3);
+        System.out.println("Add element at Last:"+obj);
+        System.out.println("Get first index value:"+obj.get(1));
+        System.out.println("Get the first element:"+obj.getFirst());
+        System.out.println("Get the last element:"+obj.getLast());
+        obj.set(1,100);
+        System.out.println("Replace the index value:"+obj);
+        obj.remove(4);
+        System.out.println("Remove the index value:"+obj);
+        obj.removeFirst();
+        System.out.println("Remove first element:"+obj);
+        obj.removeLast();
+        System.out.println("Remove the last element:"+obj);
+        System.out.println("Check element is present or not:"+obj.contains(100));
+        System.out.println("Check the size:"+obj.size());
+    }
+}
+OUTPUT:
+ 5
+ 10 20 30 40 50
+List:[10, 20, 30, 40, 50]
+Add element at first:[1, 10, 20, 30, 40, 50]
+Add element at Last:[1, 10, 20, 30, 40, 50, 3]
+Get first index value:10
+Get the first element:1
+Get the last element:3
+Replace the index value:[1, 100, 20, 30, 40, 50, 3]
+Remove the index value:[1, 100, 20, 30, 50, 3]
+Remove first element:[100, 20, 30, 50, 3]
+Remove the last element:[100, 20, 30, 50]
+Check element is present or not:true
+Check the size:4
