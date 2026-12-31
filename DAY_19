@@ -1,4 +1,4 @@
-1.USING LINKEDLIST:
+1.QUEUE USING LINKEDLIST:
 import java.util.*;
 class Node{
     int data;
